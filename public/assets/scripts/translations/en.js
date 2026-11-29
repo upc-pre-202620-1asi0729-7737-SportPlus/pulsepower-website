@@ -74,8 +74,6 @@
     },
     team: {
         heading: "Our Team",
-        videoTitle: "Meet the people behind PulsePower",
-        videoDescription: "Get to know SportPlus and how we worked together to build PulsePower.",
         videoAction: "Watch the team video in Microsoft Stream",
         videoNote: "4 min 55 sec · Opens in Microsoft Stream in a new tab.",
         role: "Software Engineering Student",

@@ -949,24 +949,8 @@ img, svg {
   color: #CBD5E1;
 }
 
-.team-video-section {
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 48px 24px 64px;
-  text-align: center;
+#team-video {
   scroll-margin-top: 100px;
-}
-
-.team-video-section h2 {
-  color: #013C59;
-  font-size: clamp(26px, 3vw, 38px);
-  margin-bottom: 12px;
-}
-
-.team-video-section p {
-  color: #475569;
-  line-height: 1.6;
-  margin-bottom: 24px;
 }
 
 .team-video-preview .youtube-play-btn {
@@ -985,9 +969,12 @@ img, svg {
   font-size: clamp(12px, 2vw, 16px);
 }
 
-.team-video-section .team-video-note {
+.overview-right .team-video-note {
   margin: 16px 0 0;
   font-size: 14px;
+  color: #475569;
+  line-height: 1.6;
+  text-align: center;
 }
 
 .video-tabs-list {
