@@ -75,7 +75,6 @@
     team: {
         heading: "Our Team",
         videoAction: "Watch the team video in Microsoft Stream",
-        videoNote: "4 min 55 sec · Opens in Microsoft Stream in a new tab.",
         role: "Software Engineering Student",
         member1Name: "Evangelista Ygnacio, Sergio Joaquin",
         member1Desc: "Software Engineering student; organized, responsible, and results-oriented. Passionate about continuous learning and staying up-to-date with new technologies, methodologies, and best practices. I adapt easily to different environments and aim to provide efficient, proactive solutions.",

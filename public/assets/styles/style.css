@@ -969,14 +969,6 @@ img, svg {
   font-size: clamp(12px, 2vw, 16px);
 }
 
-.overview-right .team-video-note {
-  margin: 16px 0 0;
-  font-size: 14px;
-  color: #475569;
-  line-height: 1.6;
-  text-align: center;
-}
-
 .video-tabs-list {
   display: flex;
   flex-direction: column;
@@ -1362,6 +1354,7 @@ img, svg {
 }
 
 .btn-pricing {
+  display: block;
   width: 100%;
   padding: 16px;
   border-radius: 20px;

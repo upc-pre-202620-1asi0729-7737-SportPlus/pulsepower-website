@@ -76,7 +76,6 @@
     team: {
         heading: "Nuestro Equipo",
         videoAction: "Ver el video del equipo en Microsoft Stream",
-        videoNote: "4 min 55 s · Se abre en Microsoft Stream en una pestaña nueva.",
         role: "Estudiante de Ingeniería de Software",
         member1Name: "Evangelista Ygnacio, Sergio Joaquin",
         member1Desc: "Estudiante de Ingeniería de Software, organizado, responsable y orientado a resultados. Apasionado por el aprendizaje continuo y la actualización constante en nuevas tecnologías, metodologías y buenas prácticas. Me adapto con facilidad a diferentes entornos y busco aportar soluciones eficientes y proactivas.",

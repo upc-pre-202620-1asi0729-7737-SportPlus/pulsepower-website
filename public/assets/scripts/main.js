@@ -1,6 +1,6 @@
 // PulsePower - Interactive Scripts & i18n Controller
 
-let currentLang = localStorage.getItem('pulsepower-lang') || 'es';
+let currentLang = 'en';
 
 // Flatten nested object: { "nav": { "home": "Inicio" } } -> { "nav.home": "Inicio" }
 function flattenTranslations(obj, prefix) {
@@ -106,7 +106,6 @@ document.addEventListener('DOMContentLoaded', function () {
                 // Toggle if clicked on track
                 currentLang = currentLang === 'en' ? 'es' : 'en';
             }
-            localStorage.setItem('pulsepower-lang', currentLang);
             applyTranslations(currentLang);
         });
     }
@@ -115,7 +114,6 @@ document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('.floating-lang-btn').forEach(function (btn) {
         btn.addEventListener('click', function () {
             currentLang = btn.dataset.lang;
-            localStorage.setItem('pulsepower-lang', currentLang);
             applyTranslations(currentLang);
         });
     });
