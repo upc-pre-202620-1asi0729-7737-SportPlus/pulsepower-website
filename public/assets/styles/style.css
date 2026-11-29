@@ -901,7 +901,8 @@ img, svg {
   background: #0B132B;
 }
 
-.youtube-video-preview img {
+.youtube-video-preview img,
+.team-video-preview img {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -909,11 +910,13 @@ img, svg {
   object-fit: cover;
 }
 
-.youtube-video-preview .youtube-play-btn {
+.youtube-video-preview .youtube-play-btn,
+.team-video-preview .youtube-play-btn {
   position: relative;
 }
 
-.youtube-video-preview:focus-visible {
+.youtube-video-preview:focus-visible,
+.team-video-preview:focus-visible {
   outline: 3px solid white;
   outline-offset: -5px;
 }
@@ -944,6 +947,47 @@ img, svg {
   font-family: 'Work Sans', sans-serif;
   font-size: 14px;
   color: #CBD5E1;
+}
+
+.team-video-section {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+  text-align: center;
+  scroll-margin-top: 100px;
+}
+
+.team-video-section h2 {
+  color: #013C59;
+  font-size: clamp(26px, 3vw, 38px);
+  margin-bottom: 12px;
+}
+
+.team-video-section p {
+  color: #475569;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.team-video-preview .youtube-play-btn {
+  background: #009F94;
+  box-shadow: 0 8px 24px rgba(0, 159, 148, 0.35);
+}
+
+.team-video-label {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px;
+  background: rgba(11, 19, 43, 0.9);
+  color: white;
+  font-size: clamp(12px, 2vw, 16px);
+}
+
+.team-video-section .team-video-note {
+  margin: 16px 0 0;
+  font-size: 14px;
 }
 
 .video-tabs-list {
